@@ -14,5 +14,7 @@ WEIGHT:525g
 
 Hub 10 speed FH-T610 Shimano - 36h of course
 
+Shimano Deore M6000 CS-HG500 Cassette - 10 Speed, 11-42t, Silver/Black
+
 
 
