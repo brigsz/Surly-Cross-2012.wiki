@@ -17,4 +17,8 @@ Hub 10 speed FH-T610 Shimano - 36h of course
 Shimano Deore M6000 CS-HG500 Cassette - 10 Speed, 11-42t, Silver/Black
 
 
+https://kstoerz.com/freespoke/?link=1&rim=1&hub=192&n=36&xL=3&xR=3
+I think I want a 3 cross 36 hole.  289.4 left 288.0 right. 
+
+
 
